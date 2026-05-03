@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+# Editors
+.idea/
+.vscode/
+# Logs and temps
+*.log
+/private/tmp/
